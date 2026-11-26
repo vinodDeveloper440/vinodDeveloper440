@@ -64,15 +64,6 @@ A modern **student-centric mobile application** designed to simplify the campus 
 **Stack:** React Native, Expo, TypeScript, NativeWind  
 🔗 [View Repository](https://github.com/vinodDeveloper440/campusos)
 
----
-
-###  AgroPulse AI
-A smart agriculture platform focused on **farm management, soil data, weather insights and AI-driven expansion**.
-
-**Stack:** React Native, Node.js, Express.js, PostgreSQL, Prisma, Redis, Docker  
-🚧 In Progress
-
----
 
 ##  AI Journey
 
