@@ -91,8 +91,7 @@ Currently learning and building in:
 ##  Connect With Me
 
 - GitHub: [github.com/vinodDeveloper440](https://github.com/vinodDeveloper440)
-- LinkedIn: **Add your LinkedIn link here**
-
+- LinkedIn: [VINOD K](https://www.linkedin.com/in/k-vinod-598561328/)
 ---
 
 <div align="center">
